@@ -1,0 +1,48 @@
+:root {
+    --primary: #6366f1;
+    --dark: #0f172a;
+    --gray: #64748b;
+    --light: #f8fafc;
+    --accent: #10b981;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+body { background: var(--light); color: var(--dark); overflow-x: hidden; }
+
+/* Navigation */
+.navbar { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(255,255,255,0.8); backdrop-filter: blur(15px); border-bottom: 1px solid #e2e8f0; height: 70px; display: flex; align-items: center; transition: 0.3s; }
+.nav-container { max-width: 1200px; margin: 0 auto; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 2rem; }
+.logo { font-size: 1.5rem; font-weight: 800; cursor: pointer; }
+.logo span { color: var(--primary); }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { text-decoration: none; color: var(--gray); font-weight: 500; transition: 0.3s; }
+.nav-links a.active, .nav-links a:hover { color: var(--primary); }
+
+/* Hero */
+.hero { height: 90vh; display: flex; align-items: center; padding: 0 10%; background: radial-gradient(circle at top right, #eef2ff, #fff); position: relative; }
+.hero h1 { font-size: 4.5rem; line-height: 1; margin-bottom: 1.5rem; animation: fadeInUp 0.8s ease; }
+.hero h1 span { color: var(--primary); }
+.badge { background: #dcfce7; color: var(--accent); padding: 6px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; display: inline-block; margin-bottom: 1rem; }
+
+/* Interactive Booking Map */
+.booking-layout { display: grid; grid-template-columns: 380px 1fr; margin-top: 70px; height: calc(100vh - 70px); }
+.sidebar { padding: 2.5rem; background: white; border-right: 1px solid #e2e8f0; }
+.parking-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 15px; padding: 2rem; }
+.slot { height: 90px; border: 2px solid #e2e8f0; border-radius: 14px; background: white; display: flex; align-items: center; justify-content: center; cursor: pointer; font-weight: 800; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.slot:hover { transform: translateY(-5px); border-color: var(--primary); color: var(--primary); box-shadow: 0 10px 20px rgba(99, 102, 241, 0.15); }
+.slot.selected { background: var(--primary); color: white; border-color: var(--primary); transform: scale(1.05); }
+.slot.occupied { background: #f1f5f9; color: #cbd5e1; cursor: not-allowed; border-style: dashed; }
+
+/* Auth Layout */
+.auth-layout { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #f1f5f9; }
+.auth-card { padding: 3rem; background: white; border-radius: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.05); width: 100%; max-width: 420px; text-align: center; }
+
+/* Interactive Utilities */
+.btn-primary { background: var(--primary); color: white; border: none; padding: 14px 28px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: 0.3s; }
+.btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+.btn-primary:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3); }
+.form-group { text-align: left; margin-bottom: 1.5rem; }
+.form-group label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.9rem; }
+.form-group input, .form-group select { width: 100%; padding: 14px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; }
+
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }

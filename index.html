@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkX | Intelligent Urban Parking</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">PARK<span>X</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="booking.html">Find a Spot</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+            <div id="navAuth" class="nav-right">
+                <a href="login.html" class="btn-nav">Login / Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge" id="liveCounter">● 14 Spots Available</div>
+            <h1>Smart Parking for <br><span>Smart Cities.</span></h1>
+            <p>Skip the search. Reserve your premium spot in seconds with our AI-powered tracking system.</p>
+            <div class="hero-btns">
+                <button class="btn-primary ripple" onclick="location.href='booking.html'">Reserve Now</button>
+                <button class="btn-secondary" onclick="location.href='pricing.html'">View Rates</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="stat-bubble">⚡ EV Ready</div>
+            <div class="stat-bubble delay">🛡️ Secure</div>
+        </div>
+    </header>
+    <script src="script.js"></script>
+</body>
+</html>

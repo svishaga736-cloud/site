@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pricing | ParkX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">PARK<span>X</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="booking.html">Find a Spot</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="pricing-container">
+        <h1>Choose Your <span>Plan</span></h1>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Hourly</h3>
+                <div class="amt">$5<span>/hr</span></div>
+                <p>Perfect for errands.</p>
+                <button class="btn-secondary" onclick="location.href='booking.html'">Book Hourly</button>
+            </div>
+            <div class="price-card featured">
+                <div class="badge">Recommended</div>
+                <h3>Full Day</h3>
+                <div class="amt">$30<span>/day</span></div>
+                <p>24h access with EV Charging.</p>
+                <button class="btn-primary" onclick="location.href='booking.html'">Book Daily</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
