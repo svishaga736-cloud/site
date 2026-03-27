@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Page</title>
+    <style>
+        /* This is the CSS (Styling) */
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f9;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <!-- This is the HTML (Structure) -->
+    <div class="container">
+        <h1>Hello World!</h1>
+        <p>This is a simple, single-file website.</p>
+        <button onclick="greet()">Click Me</button>
+    </div>
+
+    <script>
+        /* This is the JavaScript (Interaction) */
+        function greet() {
+            alert("Thanks for clicking!");
+        }
+    </script>
+
+</body>
+</html>
